@@ -5,3 +5,6 @@
 * *phase* - Can be 0 or 1. If specified makes the light have a phase. Lights with different phases don't interact.
 
 Sets the attributes of the emitter to place. Use right click or [[emplace]] to place the emitter.
+
+=========
+Applies for version 0.2.2
