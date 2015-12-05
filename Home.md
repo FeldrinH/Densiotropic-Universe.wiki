@@ -1,1 +1,6 @@
-Welcome to the Densiotropic-Universe wiki!
+Commands:
+* [[emitter]]
+* [[emplace]]
+* [[undo]]
+* [[clear]]
+* [[reset]]
