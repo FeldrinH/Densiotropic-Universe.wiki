@@ -1,4 +1,4 @@
-**emplace** *upRatio* *downRatio* *rightRatio* *leftRatio* *residueRatio* [*phase*]
+**emitter** *upRatio* *downRatio* *rightRatio* *leftRatio* *residueRatio* [*phase*]
 
 *upRatio/downRatio/rightRatio/leftRatio* - Ratios of the light that diffuses into each adjacent cell. Relative to other ratios.  
 *residueRatio* - The ratio of light that remains in the same cell. Relative to other ratios.  
