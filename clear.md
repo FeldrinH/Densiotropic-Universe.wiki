@@ -1,0 +1,3 @@
+**clear**
+
+Removes all emitters.
