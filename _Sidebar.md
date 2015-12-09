@@ -1,6 +1,6 @@
 * [[Theory]]
 * [[Simulation]]
- * [[Commands]]
+ * Commands
     * [[emitter]]
     * [[emplace]]
     * [[undo]]
