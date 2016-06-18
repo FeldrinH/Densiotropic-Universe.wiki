@@ -7,3 +7,5 @@
     * [[clear]]
     * [[reset]]
     * [[speed]]
+    * [[save]]
+    * [[load]]
